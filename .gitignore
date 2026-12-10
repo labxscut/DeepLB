@@ -34,3 +34,9 @@ logs/
 *.pid
 *.crdownload
 *.download
+
+# Local agent scratch / agent 本地临时文件
+/_tmp/
+
+# Local agent scratch / agent 本地临时文件
+/_logs/
